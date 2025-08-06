@@ -1,0 +1,1 @@
+L'objectif de ce travail était d'utiliser PySpark pour analyser un jeu de données volumineux sur les crimes signalés à Chicago. Le but était de manipuler des données massives, d'explorer les tendances criminelles et de pratiquer les opérations de base de Spark (filtrage, agrégation, etc.)
